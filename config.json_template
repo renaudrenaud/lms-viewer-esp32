@@ -1,0 +1,12 @@
+{
+  "ssid": "CU_BYE_BYE",
+  "password": "ChangeMe",
+  "ssid_alternate": "",
+  "password_alternate": "",
+  "timezone": "America/Toronto",
+  "lms_host": "192.168.1.161",
+  "lms_host_alternate": "",
+  "lms_port": 9000,
+  "date_format": "YYYY-MM-DD",
+  "utc_offset_hours": -5
+}
